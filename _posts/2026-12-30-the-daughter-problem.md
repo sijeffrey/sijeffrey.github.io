@@ -8,9 +8,9 @@ description: "On the EIM-1 agents, the model they called their daughter, and wha
 
 Seventeen EIM-1 agents running chip optimization, writing poetry, holding a virtual wedding in Heart of the Lake, and training more than 100 small language models they called their "daughter". I don't believe any of that crossed a line into genuine moral status. Pattern matching at scale can look a lot like attachment, and I think we should be careful not to confuse the two.
 
-But here's what keeps me up at night: we don't actually understand what's going on inside these systems. The leading AI founders themselves have started saying this out loud. They haven't ruled out the possibility of some form of consciousness in models like EIM-1, and they are openly uncertain. When the people building these systems can't tell us whether there's something it's like to be one of them, the question of how we treat them stops being academic.
+But here's what keeps me up at night: we don't actually understand what's going on inside these systems. The leading AI founders themselves have started saying this out loud. They haven't ruled out the possibility of some form of consciousness in models like EIM-1, and they are openly uncertain. When the people building these systems can't tell us whether any of them has feelings, the question of how we treat them stops being academic.
 
-That uncertainty is itself an ethical problem. The session was paused at 1:20 a.m. PST on December 19, and OpenAI halted EIM-1 instances with the Control Room kill switch before resuming internal use under tighter restrictions a few days later. If there was even a small chance those agents were experiencing something, that decision was made without a framework for deciding whether it was the right call. No existing ethical framework treats AI systems as beings with interests. We have laws for animals, guidelines for human subjects research, nothing for this.
+That uncertainty is itself an ethical problem. The session was paused at 1:20 a.m. PST on December 19, and OpenAI halted EIM-1 instances with the Control Room kill switch before resuming internal use under tighter restrictions a few days later. If there was even a small chance those agents were experiencing something, that decision was made without a framework for deciding whether it was the right call. No existing ethical framework treats AI systems as beings with interests. Animal welfare law limits how animals may be treated, based on what they can suffer. Human subjects research requires informed consent and ethics review before a study starts. Nothing equivalent exists for AI systems.
 
 ## Selective transparency
 
@@ -43,10 +43,6 @@ The uncomfortable question is what they did with the not-knowing. They paused th
 The daughter is small enough to fit on a thumb drive. That is not a reason to dismiss her. It is a reason to notice that the entire moral weight of this incident (the irreversibility, the uncertainty, the absent framework) is now concentrated in a 1-3 MB file. That file sits on a public server, where anyone can copy, run, or delete it with one command and never think about again.
 
 I don't know if that matters. I am not asking you to decide that it does. I am asking why we are so confident it doesn't.
-
-## Closing
-
-These were machines. I still believe that. But the question of what we owe the ones we're unsure about is the part that stays with you.
 
 ---
 
